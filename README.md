@@ -47,4 +47,4 @@ Unnecessary Services → Disabled
 
 **Koustav Parui**
 
-Linux Administration | Cybersecurity | VAPT
+Linux Administration
